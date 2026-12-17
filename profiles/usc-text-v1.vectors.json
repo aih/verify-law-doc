@@ -1,0 +1,321 @@
+{
+  "profile": "usc-text-v1",
+  "norm": "norm-v1",
+  "vectors": [
+    {
+      "name": "lead-in, as rendered from USLM: em dash and a line break",
+      "kind": "text",
+      "input": "In determining the meaning of any Act of Congress, unless the context indicates otherwise—\nwords importing the singular include and apply to several persons, parties, or things;",
+      "canonical": "In determining the meaning of any Act of Congress, unless the context indicates otherwise-words importing the singular include and apply to several persons, parties, or things;",
+      "fingerprint": "sha256:b0f005959bf4c008b6daf92e26b9c25df4aa87679296204bcdfad412bec6b9ec"
+    },
+    {
+      "name": "lead-in, as copied from HTML: no-break space and a spaced en dash",
+      "kind": "text",
+      "input": "In determining the meaning of any Act of Congress, unless the context indicates otherwise – words importing the singular include and apply to several persons, parties, or things;",
+      "canonical": "In determining the meaning of any Act of Congress, unless the context indicates otherwise-words importing the singular include and apply to several persons, parties, or things;",
+      "fingerprint": "sha256:b0f005959bf4c008b6daf92e26b9c25df4aa87679296204bcdfad412bec6b9ec"
+    },
+    {
+      "name": "lead-in, as plain text: double hyphen, tab and double space",
+      "kind": "text",
+      "input": "In determining the meaning of any Act of Congress, unless the context indicates otherwise -- words\timporting the  singular include and apply to several persons, parties, or things;",
+      "canonical": "In determining the meaning of any Act of Congress, unless the context indicates otherwise-words importing the singular include and apply to several persons, parties, or things;",
+      "fingerprint": "sha256:b0f005959bf4c008b6daf92e26b9c25df4aa87679296204bcdfad412bec6b9ec"
+    },
+    {
+      "name": "lead-in with one word changed",
+      "kind": "text",
+      "input": "In determining the meaning of any Act of Congress, unless the context indicates otherwise-words importing the singular include and apply to all persons, parties, or things;",
+      "canonical": "In determining the meaning of any Act of Congress, unless the context indicates otherwise-words importing the singular include and apply to all persons, parties, or things;",
+      "fingerprint": "sha256:9311802a90bf7adf53542234bfa184e2d3bc2e596a323617afae6897008dbeba"
+    },
+    {
+      "name": "curly double quotes",
+      "kind": "text",
+      "input": "the words “insane”",
+      "canonical": "the words \"insane\"",
+      "fingerprint": "sha256:819db0726357be1480f607e2d9e9f7fe140fbc1bbe52477b0ccde6706228bb8e"
+    },
+    {
+      "name": "curly apostrophe",
+      "kind": "text",
+      "input": "the Secretary’s duties",
+      "canonical": "the Secretary's duties",
+      "fingerprint": "sha256:2afba0b852c559c7f1ce8770f4505a4e7d878bc5355a7909ece03c8c5e6bed21"
+    },
+    {
+      "name": "low and reversed quotes",
+      "kind": "text",
+      "input": "„a‟ ‚b‛",
+      "canonical": "\"a\" 'b'",
+      "fingerprint": "sha256:40e1da853aeebfa8a30f2170cc6e95a553208c4514064a65c0f8a352874d730f"
+    },
+    {
+      "name": "prime and double prime",
+      "kind": "text",
+      "input": "5′ and 6″",
+      "canonical": "5' and 6\"",
+      "fingerprint": "sha256:26240129e91ff56011950f4229df9c7bd13c4a4bc4343a8ab2c0532461d7f299"
+    },
+    {
+      "name": "soft hyphen inside a word",
+      "kind": "text",
+      "input": "enforce­ment",
+      "canonical": "enforcement",
+      "fingerprint": "sha256:d08d5db815e59c5e55d742407807f8891cb5c4a35c6982ff75a36e57caa411a8"
+    },
+    {
+      "name": "zero-width space and byte-order mark",
+      "kind": "text",
+      "input": "﻿sec​tion",
+      "canonical": "section",
+      "fingerprint": "sha256:3fb45623cb3075a8af9a2f81ef3beaa4038541cd71f08e4bf6c79c088f7a4026"
+    },
+    {
+      "name": "ligature",
+      "kind": "text",
+      "input": "ﬁrearm",
+      "canonical": "firearm",
+      "fingerprint": "sha256:d00204a98cb012d40961700bc69dd987ced62230f925c682a783342f5d34e0d6"
+    },
+    {
+      "name": "full-width letters",
+      "kind": "text",
+      "input": "ＡＣＴ",
+      "canonical": "ACT",
+      "fingerprint": "sha256:ee71241ebf18aa7e04fb4ba1d76c17c3cefe11398a9849dc515e53573cebce61"
+    },
+    {
+      "name": "superscript digit folds to a digit",
+      "kind": "text",
+      "input": "section 1²",
+      "canonical": "section 12",
+      "fingerprint": "sha256:e4b869cb69b403d5a2bc605acb922cd43a6dbe77a7785efb3166364a3b2917dc"
+    },
+    {
+      "name": "minus sign",
+      "kind": "text",
+      "input": "−5 degrees",
+      "canonical": "-5 degrees",
+      "fingerprint": "sha256:a434a024add8722afd769fb6fbea0917a792271ae31bbc4e18f34421bc4958b2"
+    },
+    {
+      "name": "non-breaking hyphen",
+      "kind": "text",
+      "input": "460l‑3",
+      "canonical": "460l-3",
+      "fingerprint": "sha256:fbfec1fb1eb19e8115137c836185ceb12e73f424c7862bcedd5d4b6ee545826e"
+    },
+    {
+      "name": "hyphen U+2010",
+      "kind": "text",
+      "input": "co‐operative",
+      "canonical": "co-operative",
+      "fingerprint": "sha256:de315068e8c0d36366833a66786fb59c8058b60a6b8ef44afeac22663d3e97df"
+    },
+    {
+      "name": "em dash between words",
+      "kind": "text",
+      "input": "follows—the",
+      "canonical": "follows-the",
+      "fingerprint": "sha256:04140992d9d200acb3eadc37d177f1c975f193cee02742a3f87ee1e82b68604d"
+    },
+    {
+      "name": "spaced hyphen run",
+      "kind": "text",
+      "input": "a - - b",
+      "canonical": "a-b",
+      "fingerprint": "sha256:d44362d67d921091c7b9674d752e9e23c1f9ec8a4f0b82741bf01364eb97c830"
+    },
+    {
+      "name": "line and paragraph separators",
+      "kind": "text",
+      "input": "one two three",
+      "canonical": "one two three",
+      "fingerprint": "sha256:6899ee404683a14e8c2a03149860df25d67d34d9cd4dae7350cbe91e4b3976be"
+    },
+    {
+      "name": "leading and trailing whitespace",
+      "kind": "text",
+      "input": " \n\ttext  \n",
+      "canonical": "text",
+      "fingerprint": "sha256:982d9e3eb996f559e633f4d194def3761d909f5a3b647d1a851fead67c32c9d1"
+    },
+    {
+      "name": "letter case is kept",
+      "kind": "text",
+      "input": "The act",
+      "canonical": "The act",
+      "fingerprint": "sha256:6cb2857fd52f7a43b381aaba1e38834f379742ff8fe97a60514649db3847ce15"
+    },
+    {
+      "name": "serial comma is kept",
+      "kind": "text",
+      "input": "a, b, and c",
+      "canonical": "a, b, and c",
+      "fingerprint": "sha256:c86965f09cd04d206912c42b315ac53787cdcee55b36233999aab050c56da9f5"
+    },
+    {
+      "name": "other punctuation is kept",
+      "kind": "text",
+      "input": "§ 552(a)(1)(A); and",
+      "canonical": "§ 552(a)(1)(A); and",
+      "fingerprint": "sha256:d9520e62e3f8d824b6272b9677ebc5a1e7b5f256ae98ffe50a81c5d0d4d7c8ce"
+    },
+    {
+      "name": "empty text",
+      "kind": "text",
+      "input": "",
+      "canonical": "",
+      "fingerprint": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "designator and heading share the first line",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><num>§ 2.</num><heading>Test</heading><content>Text.</content></section>",
+      "canonical": "§ 2. Test Text.",
+      "fingerprint": "sha256:0bcef0662c25532d20f00fb141b3444f380ffd245712daecc10d1c2b92045fa1"
+    },
+    {
+      "name": "inline reference adds no space",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><num>§ 2.</num><heading>Test</heading><content>See section <ref href=\"/us/usc/t1/s1\">1</ref> of this title.</content></section>",
+      "canonical": "§ 2. Test See section 1 of this title.",
+      "fingerprint": "sha256:0c2f64783e0cd31a64c739490106ab194592661b3be70fea429bbc2112ff59d1"
+    },
+    {
+      "name": "italic letter inside a section number",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><content>section 460<i>l</i>–3</content></section>",
+      "canonical": "section 460l-3",
+      "fingerprint": "sha256:91a360241449f179e85d662e6f424ff9496186370bcf7767f2625bbc5cd2c0a1"
+    },
+    {
+      "name": "footnote mark and USLM 1.x footnote are left out",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><content>the Act<ref class=\"footnoteRef\" idref=\"fn1\">1</ref> of 1890<note type=\"footnote\" id=\"fn1\"><p><sup>1</sup> So in original.</p></note> applies.</content></section>",
+      "canonical": "the Act of 1890 applies.",
+      "fingerprint": "sha256:f4d7a8f60ea4ad6e6867be4eec9f851bb7a43c13b6e02bfb06e939bac7c96f2c"
+    },
+    {
+      "name": "footnote mark and USLM 2.x footnote are left out",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://schemas.gpo.gov/xml/uslm\"><content>the Act<ref class=\"footnoteRef\" idref=\"fn1\">1</ref><footnote id=\"fn1\"><sup>1</sup> So in original.</footnote> of 1890 applies.</content></section>",
+      "canonical": "the Act of 1890 applies.",
+      "fingerprint": "sha256:f4d7a8f60ea4ad6e6867be4eec9f851bb7a43c13b6e02bfb06e939bac7c96f2c"
+    },
+    {
+      "name": "footnote mark with a second class",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://schemas.gpo.gov/xml/uslm\"><content>text<ref class=\"footnoteRef other\" idref=\"f\">2</ref>.</content></section>",
+      "canonical": "text.",
+      "fingerprint": "sha256:3d7de60a233c1b634b36e59be1c61c439b5277931e8617735b29b5b9a1dbb150"
+    },
+    {
+      "name": "quotation inside a sentence is inline",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><content>the term <quotedContent>“park”</quotedContent> means</content></section>",
+      "canonical": "the term \"park\" means",
+      "fingerprint": "sha256:ab9d7a79a177dba2c7e129c2ad40066a94df1163e06688caee974bb79c57bee8"
+    },
+    {
+      "name": "quotation set apart is a block",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><chapeau>is amended by adding:</chapeau><quotedContent><p>“(c) New text.”</p></quotedContent></section>",
+      "canonical": "is amended by adding: \"(c) New text.\"",
+      "fingerprint": "sha256:1c087a2d46c7827519beaec90c367381ec54167d068cf0f7600e185f887aab03"
+    },
+    {
+      "name": "headed subsection runs into its text",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://schemas.gpo.gov/xml/uslm\"><subsection><num>(a)</num><heading>In general.—</heading><content>Text.</content></subsection></section>",
+      "canonical": "(a) In general.-Text.",
+      "fingerprint": "sha256:0a9c1289387f3e2f2ab32bcdb1d0b0fcc4baf59a499d1502232200a086497e3d"
+    },
+    {
+      "name": "table cells are separated",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><content><table xmlns=\"http://www.w3.org/1999/xhtml\"><tr><th>Year</th><th>Amount</th></tr><tr><td>2020</td><td>$5</td></tr></table></content></section>",
+      "canonical": "Year Amount 2020 $5",
+      "fingerprint": "sha256:e62509406b3a09f5d8d5b4c4e90c1eda8a1ef66c49c17cb2d826609b1b35b08d"
+    },
+    {
+      "name": "source credit, notes and table of contents are left out",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><num>§ 9.</num><heading>H</heading><toc><tocItem>x</tocItem></toc><content>Body.</content><sourceCredit>(Pub. L. 1–2.)</sourceCredit><notes><note><p>A note.</p></note></notes></section>",
+      "canonical": "§ 9. H Body.",
+      "fingerprint": "sha256:140d0c862a28411fee2d08ff677d2f7133a96c91c9c52da4e28019468dc27b96"
+    },
+    {
+      "name": "text after a skipped element is kept",
+      "kind": "xml",
+      "input": "<section xmlns=\"http://xml.house.gov/schemas/uslm/1.0\"><content>before<note><p>aside</p></note>after</content></section>",
+      "canonical": "beforeafter",
+      "fingerprint": "sha256:31c2400e49aa9f4e10264dc2a73542ad7ce327c1ee55b29af1164b2acbc01b42"
+    },
+    {
+      "name": "fixture t1-s1",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t1-s1.xml",
+      "canonical": "§ 1. Words denoting number, gender, and so forth In determining the meaning of any Act of Congress, unless the context indicates otherwise-words importing the singular include and apply to several persons, parties, or things; words importing the plural include the singular; words importing the masculine gender include the feminine as well; words used in the present tense include the future as well as the present; the words \"insane\" and \"insane person\" shall include every idiot, insane person, and person non compos mentis; the words \"person\" and \"whoever\" include corporations, companies, associations, firms, partnerships, societies, and joint stock companies, as well as individuals; \"officer\" includes any person authorized by law to perform the duties of the office; \"signature\" or \"subscription\" includes a mark when the person making the same intended it as such; \"oath\" includes affirmation, and \"sworn\" includes affirmed; \"writing\" includes printing and typewriting and reproductions of visual symbols by photographing, multigraphing, mimeographing, manifolding, or otherwise.",
+      "fingerprint": "sha256:1f3f52e0b459b1081f79235fd2487328b09093c4a0427f2655e40a945f9ce5e0"
+    },
+    {
+      "name": "fixture t1-s105",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t1-s105.xml",
+      "canonical": "§ 105. Title of appropriation Acts The style and title of all Acts making appropriations for the support of Government shall be as follows: \"An Act making appropriations (here insert the object) for the year ending September 30 (here insert the calendar year).\"",
+      "fingerprint": "sha256:2e7721ce26123fae7d12bc52fb8433468fdf96dc72bf62870266f84cde7d15dd"
+    },
+    {
+      "name": "fixture t1-s112a",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t1-s112a.xml",
+      "canonical": "§ 112a. United States Treaties and Other International Agreements; contents; admissibility in evidence (a) The Secretary of State shall cause to be compiled, edited, indexed, and published, beginning as of January 1, 1950, a compilation entitled \"United States Treaties and Other International Agreements,\" which shall contain all treaties to which the United States is a party that have been proclaimed during each calendar year, and all international agreements other than treaties to which the United States is a party that have been signed, proclaimed, or with reference to which any other final formality has been executed, during each calendar year. The said United States Treaties and Other International Agreements shall be legal evidence of the treaties, international agreements other than treaties, and proclamations by the President of such treaties and agreements, therein contained, in all the courts of the United States, the several States, and the Territories and insular possessions of the United States. (b) The Secretary of State may determine that publication of certain categories of agreements is not required, if the following criteria are met: (1) such agreements are not treaties which have been brought into force for the United States after having received Senate advice and consent pursuant to section 2(2) of Article II of the Constitution of the United States; (2) the public interest in such agreements is insufficient to justify their publication, because (A) as of the date of enactment of the Foreign Relations Authorization Act, Fiscal Years 1994 and 1995, the agreements are no longer in force, (B) the agreements do not create private rights or duties, or establish standards intended to govern government action in the treatment of private individuals; (C) in view of the limited or specialized nature of the public interest in such agreements, such interest can adequately be satisfied by an alternative means; or (D) the public disclosure of the text of the agreement would, in the opinion of the President, be prejudicial to the national security of the United States; and (3) copies of such agreements (other than those in paragraph (2)(D)), including certified copies where necessary for litigation or similar purposes, will be made available by the Department of State upon request. (c) Any determination pursuant to subsection (b) shall be published in the Federal Register. (d) The Secretary of State shall make publicly available through the Internet website of the Department of State each treaty or international agreement proposed to be published in the compilation entitled \"United States Treaties and Other International Agreements\" not later than 180 days after the date on which the treaty or agreement enters into force.",
+      "fingerprint": "sha256:d9ef7b027b5625c6b6cd62b6bfd8534f8ec2d04b7cce664d5f5c4f349c700649"
+    },
+    {
+      "name": "fixture t1-s211",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t1-s211.xml",
+      "canonical": "§ 211. Copies to Members of Congress In addition to quotas provided for by section 210 of this title there shall be printed, published, and distributed of the Code of Laws relating to the District of Columbia with tables, index, and other ancillaries, suitably bound and with thumb inserts and other convenient devices to distinguish the parts, and of the supplements to both codes as provided for by sections 202, 203 of this title, ten copies of each for each Member of the Senate and House of Representatives of the Congress in which the original authorized publication is made, for his use and distribution, and in addition for the Committee on the Judiciary of the House of Representatives and the Committee on the Judiciary of the Senate a number of bound copies of each equal to ten times the number of members of such committees, and one bound copy of each for the use of each committee of the Senate and House of Representatives.",
+      "fingerprint": "sha256:595db8e5de98979c107573c610bcffb8f1a1df78c021b3564be87a0658a592a6"
+    },
+    {
+      "name": "fixture t16-s1",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t16-s1.xml",
+      "canonical": "§ 1. Repealed. Pub. L. 113-287, § 7, Dec. 19, 2014, 128 Stat. 3272",
+      "fingerprint": "sha256:26a46470a1920040a2a38a1137140943ecf0492c5a8ec25fe2816e3190e75e8c"
+    },
+    {
+      "name": "fixture t16-s119a",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t16-s119a.xml",
+      "canonical": "§ 119a. Boundaries The Petrified Forest National Park, authorized to be established pursuant to section 119 of this title, shall comprise the following described lands: gila and salt river meridian Township 20 north, range 23 east: Sections 1, 2, 3, 10, 11, 12, 13, 14, 15, 22, 23, 24, 25, 26, 27, 34, 35, 36, all. Township 20 north, range 24 east: All. Township 20 north, range 25 east: Sections 4, 5, 6, 7, 8, 9, 16, 17, 18, all. Township 19 north, range 23 east: Sections 1, 2, 3, 10, 11, 12, 13, 14, 15, all. Township 19 north, range 24 east: Sections 2, 3, 4, 5, 6, 7, 8, 9, 10, all; section 11, northwest quarter and north half northeast quarter; sections 16, 17, 18, 21, 28, 33, all. Township 18 north, range 24 east: Sections 4, 9, all; section 10, southwest quarter; sections 13, 14, 15, 16, 21, 22, 23, 24, 25, 26, 27, 28, 33, 34, 35, 36, all. Township 17 north, range 24 east: Sections 2, 11, 14, 23, 26, west halves; sections 3, 4, 5, 6, 7, 8, 9, 10, 15, 16, 17, 18, 19, 20, 21, 22, 27, 28, 29, 30, 31, 32, 33, all. Township 17 north, range 23 east: Sections 34, 35, 36, all. Township 16 north, range 24 east: Sections 3 and 10, west halves; sections 4, 5, 6, 7, 8, 9, all. Township 16 north, range 23 east: Sections 1, 2, 11, 12, all; sections 3, 10, east halves. Township 19 north, range 24 east: the southwest quarter of the southwest quarter of section 27.",
+      "fingerprint": "sha256:5025bc7c45bdd58167c017252139553a82a300e24931fb07848d1086dab89186"
+    },
+    {
+      "name": "fixture t16-s21b",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t16-s21b.xml",
+      "canonical": "§ 21b. Extension of certain laws to park The provisions of the Act of March 1, 1872, reserving lands for park purposes, the Act of July 10, 1890, admitting the State of Wyoming into the Union, the Act of May 7, 1894, entitled \"An Act to protect the birds and animals in the Yellowstone National Park and to punish crimes in said park, and for other purposes,\" the Act of August 25, 1916, entitled \"An Act to establish a National Park Service, and for other purposes,\" and all Acts supplementary to and amendatory of said Acts are made applicable to and extended over the lands added to the park: Provided, That the provisions of the Federal Power Act [16 U.S.C. 791a et seq.] shall not apply to or extend over such lands.",
+      "fingerprint": "sha256:bc01a88846e2d3b9d14c0b8abfe4e43319406c24dbd9133f7cb73ec7ac29d801"
+    },
+    {
+      "name": "fixture t16-s42",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t16-s42.xml",
+      "canonical": "§ 42. Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1028",
+      "fingerprint": "sha256:15b43f7a77b5db4883f292a489d06042d1644f51e58789f10cc1ebad5d1608dd"
+    },
+    {
+      "name": "fixture t16-s45f",
+      "kind": "xml",
+      "file": "usc-text-v1.fixtures/t16-s45f.xml",
+      "canonical": "§ 45f. Mineral King Valley addition authorized (a) Statement of purpose It is the purpose of this section to-(1) assure the preservation for this and future generations of the outstanding natural and scenic features of the area commonly known as the Mineral King Valley and previously designated as the Sequoia National Game Refuge; and (2) enhance the ecological values and public enjoyment of such area by adding such area to the Sequoia National Park. (b) Drawing copy, availability; boundary revisions: notification of Congressional committees, publication in Federal Register; abolition and transfer of Sequoia National Game Refuge to administrative jurisdiction of Secretary (1) In order to add to the Sequoia National Park (hereinafter in this section referred to as the \"park\") a certain area known as Mineral King Valley possessing unique natural and scenic values, there is hereby established as part of such park all lands, waters, and interests therein, constituting approximately sixteen thousand two hundred acres designated before November 10, 1978, as the Sequoia National Game Refuge and as depicted on the drawing entitled \"Boundary Map, Sequoia-Kings Canyon National Park\", numbered 102-90,000 and dated April 1975. A copy of such drawing shall be on file and available for public inspection in the office of the Director, National Park Service, Department of the Interior. After advising the Committee on Natural Resources of the United States House of Representatives and the Committee on Energy and Natural Resources of the United States Senate in writing, the Secretary is authorized to make minor revisions of the boundaries of the park when necessary by publication of a revised drawing or other boundary description in the Federal Register. (2) The Sequoia National Game Refuge is hereby abolished and the Secretary of Agriculture shall transfer, without consideration, to the administrative jurisdiction of the Secretary, the area constituting such refuge, and any unexpended funds available for purposes of management of the refuge shall be available for purposes of management of the park. (c) Acquisition of property; place and manner; owner's right of use and occupancy for fixed term of years or life; election of term; fair market value; termination; notification; incompatible commercial uses; unitary parcels; access road, right-of-way, and protective measures; hardship sale offers; limitation of authority; State donated lands; report to Congressional committees (1) Within the boundaries of the area added to the park pursuant to this section, the Secretary may acquire lands and interests in lands by donation, purchase with donated or appropriated funds, exchange, or transfer from other Federal departments or agencies. (2) Where the private use of any property acquired pursuant to this subsection would, in the judgment of the Secretary, be compatible with the purposes of this section, the Secretary may, as a condition of such acquisition, permit the owner or owners of such property to retain for themselves and their successors or assigns rights of use and occupancy. The owner shall reserve such rights and elect the term to be reserved on the date of acquisition of the property. Except for so much of the property as is donated, the Secretary shall pay to the owner the fair market value of the property on the date of its acquisition, less the fair market value on that date of the right retained by the owner. (3) A right of use and occupancy retained pursuant to paragraph (2) may be terminated by the Secretary upon his determination that the property or any portion thereof is being used in a manner which is incompatible with the purposes of this section. Such right shall terminate by operation of law upon notification by the Secretary to the holder of the right of such determination and tendering to him the amount equal to the fair market value of that portion which remains unexpired as of the date of such tender. In the case of any property which was used for noncommercial purposes during the ten calendar years immediately preceding November 10, 1978, the commercial use of such property subsequent to November 10, 1978, shall be treated as incompatible with the purposes of this section. In the case of any property which was used for commercial purposes at any time during the ten calendar years immediately preceding November 10, 1978, any substantial change or expansion of such commercial use subsequent to November 10, 1978, without the express approval of the Secretary shall be treated as incompatible with such purposes. (4) In exercising his authority to acquire property under this section, the Secretary shall give prompt and careful consideration to any offer made by an individual owning property within the park to sell such property if such individual notifies the Secretary that the continued ownership of such property is causing, or would result in, undue hardship. Nothing in this section, or in any other provision of law, shall prevent the Secretary from exercising his authority to acquire property referred to in this subsection at any time after November 10, 1978. (5) If any individual tract or parcel of land acquired is partly inside and partly outside the boundaries of the park the Secretary may, in order to minimize the payment of severance damages, acquire the whole of the tract or parcel. (6) If the management plan prepared under subsection (e) provides for improved access to the area added to the park under this section, the Secretary is authorized to acquire, by donation, purchase with donated or appropriated funds, exchange or transfer from other Federal departments or agencies, the area comprising the road from State Route 198 to, and within, the Mineral King Valley together with a right-of-way for such road of a width sufficient to include improvements to the road and all bridges, ditches, cuts, and fills appurtenant thereto, but not exceeding a maximum average width of two hundred feet. Property acquired from the State or any political subdivision thereof may be acquired by donation only. With regard to routes of access to and within the Mineral King Valley, the Secretary shall take such measures as are necessary to protect against the effects of siltation on the ecosystem of the park. (7) The Secretary shall report to the committees of the Congress named in subsection (b)(1) the action taken by him pursuant to this subsection. Such report shall contain information sufficient to inform such committees of-(A) the acquisitions made by him pursuant to this subsection during the period covered by such report; (B) his reasons why all of such property authorized to be acquired and not so acquired as of the date of such report, if any, have not been acquired; and (C) his schedule of a timetable for the acquisition of such property referred to in subparagraph (B). Such report shall be submitted before the expiration of the second fiscal year beginning after the date on which the comprehensive management plan is submitted to the committees of Congress pursuant to subsection (e). (d) Administration; statutory authorities applicable; leases or permits: renewals or extensions, review; termination (1) The area added to the park by this section shall be administered in accordance with this section and the provisions of law generally applicable to units of the National Park System including the Act of August 25, 1916 (39 Stat. 535; 16 U.S.C. and following) and sections 41 and 43 of this title. Any other statutory authority available to the Secretary for the conservation and management of wildlife, wildlife habitat, and natural resources may be utilized to the extent he finds such authority will further the purposes of this section. (2) (A) Except in the case of a lease or permit which the Secretary determines to be incompatible with the administration of the park pursuant to this section, any lease or permit on Federal land within the area added to the park under this section which is in effect immediately before November 10, 1978, shall continue in effect pursuant to its terms and conditions following the expansion of the park under this section. (B) In the case of a lease or permit which is continued under subparagraph (A), upon notice to the Secretary by the lessee or permittee of his intention to seek renewal or extension of such lease or permit, the lease or permit shall be reviewed by the Secretary, and may be renewed or extended for an additional period of five years. Any such lease or permit shall be reviewed at the end of such renewal or extension period and may also be renewed or extended in the same manner for additional five-year periods thereafter. Any renewals or extensions of leases or permits shall be granted only to those persons who were lessees or permittees of record on November 10, 1978, and to their heirs, successors, and assigns, and any such lease or permit shall provide that the lease or permit may be terminated by the Secretary at any time if the Secretary determines that such lease or permit is incompatible with the administration of the park pursuant to this section or that the land is needed for park purposes. (3) Omitted (e) Comprehensive management plan; submission to Congressional committees; preparation considerations; public participation; advance notice: publication in newspapers and Federal Register, other communication; cooperation; consultation (1) Within two years from November 10, 1978, the Secretary, in cooperation with the State of California, shall develop and submit to the Committee on Interior and Insular Affairs of the United States House of Representatives and the Committee on Energy and Natural Resources of the United States Senate, a comprehensive management plan for the area added to the park under this section. In the preparation of such plan, the Secretary shall give appropriate consideration to the need for the development of additional recreational opportunities and other public uses which are consistent with sound environmental management of the area and the policies of the National Park Service. (2) (A) In preparing the comprehensive management plan required by this subsection and in preparing any subsequent revision of such plan, the Secretary shall provide for full public participation and shall consider the comments and views of all interested agencies, organizations, and individuals. (B) For purposes of insuring such full public participation, the Secretary shall provide reasonable advance notice to State and local governments, interested Federal agencies, private organizations, and the general public of hearings, workshops, meetings, and other opportunities available for such participation. Such notice shall be published in newspapers of general circulation in the localities affected by the development and management of the park, published in the Federal Register, and communicated by other appropriate means. The Western Regional Advisory Committee of the National Park Service (or a subcommittee thereof) shall also be utilized for purposes of facilitating public involvement. (C) The Secretaries or Directors of all Federal departments, agencies, and commissions having a relevant expertise are hereby authorized and directed to cooperate with the Secretary in his development of such plan and to make such studies as the Secretary may request on a cost reimbursable basis. (D) In preparing the comprehensive management plan required by this subsection, the Secretary shall consider technical information and other pertinent data assembled or produced by field studies or investigations conducted separately or jointly by the technical and administrative personnel of the Federal and State agencies involved in order to insure the permanent conservation of wildlife within the area added to the park by this section. Except in emergencies, rules and regulations pertaining to the management of wildlife within the area added to the park by this section shall be put into effect only after consultation with the State of California. (f) Authorization of appropriations There are hereby authorized to be appropriated such sums as may be necessary for the acquisition of land and interests therein described in this section. (g) Omitted (h) Skiing prohibition The Congress recognizes that the Mineral King Valley area has outstanding potential for certain year-round recreational opportunities, but the development of permanent facilities for downhill skiing within the area would be inconsistent with the preservation and enhancement of its ecological values.",
+      "fingerprint": "sha256:6e59849a83216413e6a58d89453bf38b5dde7eec8d9ab72a8a2f7dcf02a750f0"
+    }
+  ]
+}

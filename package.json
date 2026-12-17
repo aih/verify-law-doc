@@ -1,0 +1,30 @@
+{
+  "name": "verify-law-doc",
+  "version": "0.1.0",
+  "description": "Canonical text and fingerprints for legislative documents",
+  "license": "MIT",
+  "type": "module",
+  "main": "./js/index.js",
+  "types": "./js/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./js/index.d.ts",
+      "default": "./js/index.js"
+    }
+  },
+  "files": [
+    "js/*.js",
+    "js/index.d.ts",
+    "profiles/*.md",
+    "profiles/*.vectors.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test js/test/*.test.js"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "^0.9.10"
+  }
+}
