@@ -12,7 +12,15 @@ jobs:
       matrix:
         python: ["3.11", "3.13"]
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout initializes a SHA-1 repository, which cannot fetch
+      # from this SHA-256 one ("couldn't find remote ref").
+      - name: Check out
+        run: |
+          git init --quiet --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git fetch --quiet --depth=1 origin "${{ github.ref }}"
+          git checkout --quiet --detach FETCH_HEAD
+          git log -1 --format='%H %s'
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: ${{ matrix.python }}
@@ -23,7 +31,15 @@ jobs:
   javascript:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout initializes a SHA-1 repository, which cannot fetch
+      # from this SHA-256 one ("couldn't find remote ref").
+      - name: Check out
+        run: |
+          git init --quiet --object-format=sha256 .
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git fetch --quiet --depth=1 origin "${{ github.ref }}"
+          git checkout --quiet --detach FETCH_HEAD
+          git log -1 --format='%H %s'
       - uses: actions/setup-node@v4
         with:
           node-version: 22
