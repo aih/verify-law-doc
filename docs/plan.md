@@ -74,30 +74,35 @@ Phase 1 gives every section version a `sha256:` fingerprint of its canonical tex
 - `js/`: the JavaScript implementation.
 - Tests in both languages run every vector. CI runs both and checks that the generated files are current.
 
-### In uscode-redesign
+### In uscode-redesign (done in aih/uscode-redesign#151, ADR-0127 there)
 
-1. **Storage.** Add `section_versions.text_fingerprint` (the 32-byte digest, nullable) with an index, so a fingerprint can be looked up.
-2. **Load.** Compute the fingerprint in the parser while the section is in hand, as `text_hash` is computed today, and write it with each new version.
-3. **Backfill.** `python -m ingest fingerprints` fills the column for existing versions, one title at a time, and can be resumed. It writes `docs/verification/fingerprints.json` with the number of versions, the number of distinct fingerprints and the count left empty.
+1. **Storage.** `section_versions.text_fingerprint` holds the 32-byte digest, nullable, with an index, so a fingerprint can be looked up.
+2. **Load.** The parser computes the fingerprint while the section is in hand, beside `text_hash`, and the loader writes it with each new version.
+3. **Backfill.** `python -m ingest fingerprints` fills the column for existing versions, 2,000 at a time with a commit after each, so it can be resumed. The deploy script runs it on every deploy.
 4. **API.**
-   - The section answer gains `text_fingerprint` and `fingerprint_profile`.
-   - `GET /api/v1/fingerprints/{sha256}` lists every section and release-point range with that fingerprint. A client can check a copy by sending only its hash.
+   - The section answer has `text_fingerprint` and `fingerprint_profile`.
+   - `GET /api/v1/fingerprints/{fingerprint}` lists every stored version with that fingerprint, with its first and last release point and how many release points publish it. A client checks a copy by sending only its fingerprint.
 5. **Reader.**
-   - The release facts on a section page show the fingerprint with a copy button.
-   - `/app/verify` takes pasted text and, optionally, a citation. The hash is computed in the browser. With a citation, the page compares it to that section's fingerprint at the chosen release point; without one, it sends only the hash to the lookup route and lists the matches.
-6. **Parity.** A test runs the core's Python and JavaScript implementations over the sections of the committed fixtures and samples and checks that they agree.
-7. **Documentation.** An ADR for the decision, a section in the user guide chapter "Checking this site" with scenario tests, and the verification artifact.
+   - A section page prints the fingerprint under the text with a "Check a copy" link.
+   - `/app/verify` takes a paste of text or of USLM XML, and optionally a citation. The fingerprint is computed in the browser. With a citation, the page compares it with that section's fingerprint at the chosen release point. In every case it sends only the fingerprint to the lookup route and lists the matches.
+6. **Parity.** `scripts/fingerprints.py` writes the Python fingerprints of the fixtures and samples to `docs/verification/`, and a Vitest test computes the JavaScript fingerprints and compares them. They agree on all 11,512 sections of the four samples.
+7. **Documentation.** ADR-0127, a section of the user guide chapter "Checking this site" with three scenario tests, and the two verification artifacts.
 
 ### Dependencies
 
-The site takes the core as a dependency pinned to a commit: a Git URL in `pyproject.toml` and a tarball URL in `frontend/package.json`. Publishing to PyPI and npm can follow once the interface settles.
+The site takes the core as a dependency pinned to a commit, by tarball URL (`https://github.com/aih/verify-law-doc/archive/COMMIT.tar.gz`) in both `pyproject.toml` and `frontend/package.json`. This repository uses SHA-256 commit ids, and uv and pip refuse a `git+https` URL to it. Publishing to PyPI and npm can follow once the interface settles.
 
 ### Done when
 
-- Every vector passes in both languages.
-- The site's Python and JavaScript fingerprints agree on every section of the samples.
-- The backfill leaves no version without a fingerprint.
-- The fingerprint of a section copied from the site's own page, and from the site's copy control, equals the fingerprint of its XML for every section in a sample of Title 1 and 500 sections across titles. The result is recorded in `docs/verification/`.
+- Every vector passes in both languages. (Done.)
+- The site's Python and JavaScript fingerprints agree on every section of the samples. (Done: 11,512 of 11,512.)
+- The backfill leaves no version without a fingerprint. (Done on the development corpus; owed on the deployed box after the deploy.)
+- The fingerprint of a section copied from the site's own page, and from the site's copy control, equals the fingerprint of its XML for every section in a sample of Title 1 and 500 sections across titles. The result is recorded in `docs/verification/`. (Owed: it needs a browser.)
+
+### Findings
+
+- **USLM generations.** Title 16 in the USLM 1.x and 2.x samples shares a fingerprint for 3,218 of the 4,996 identifiers in both. USLM 2.x writes a subsection heading in title case followed by `.—` ("In General.—"), where 1.x writes it in sentence case with nothing after it ("In general"). Ignoring case and `.—`, 4,808 of the 4,996 agree. The samples are from different release points, so some of the other 188 differ in their words. A title that OLRC moves from 1.x to 2.x would therefore get a new fingerprint for every section with a headed subsection. Before Phase 2 signs records, decide whether `usc-text-v2` should fold heading case and the `.—` separator, or whether a generation change is recorded as a new fingerprint version.
+- **Footnotes.** The profile leaves footnotes out. A copy taken from the reader's page includes the footnote marker's digit, so it does not match. The site's copy control can be changed to produce the canonical text, or the reader can offer a "copy canonical text" action.
 
 ## Phase 2: signed records
 

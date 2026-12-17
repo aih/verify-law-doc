@@ -17,8 +17,11 @@ A profile says how the text of one kind of document is extracted and normalized.
 ## Python
 
 ```
-pip install "verify-law-doc @ git+https://github.com/aih/verify-law-doc"
+pip install "verify-law-doc @ https://github.com/aih/verify-law-doc/archive/COMMIT.tar.gz"
 ```
+
+`COMMIT` is a full commit id. This repository uses SHA-256 commit ids, and pip and uv refuse a
+`git+https` URL to it ("mismatched algorithms"), so install from the tarball.
 
 ```python
 from verify_law_doc import fingerprint_text, fingerprint_xml
